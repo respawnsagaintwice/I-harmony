@@ -1,14 +1,13 @@
-# Environment files and secrets
+# AWS credentials and secrets
 .env
 .env.*
-!.env.example
 .aws/
 *.pem
 *.key
 
 # Python
 __pycache__/
-*.py[cod]
+*.pyc
 
 # Node
 node_modules/
@@ -18,6 +17,3 @@ build/
 # System files
 .DS_Store
 Thumbs.db
-
-# Editor
-.vscode/
